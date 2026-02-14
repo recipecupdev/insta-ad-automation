@@ -1,0 +1,73 @@
+{
+  "schedule": {
+    "monday": {
+      "bengaluru": {
+        "time": "10:00",
+        "content_type": "chef_spotlight",
+        "language": "english",
+        "priority": "high"
+      },
+      "delhi": {
+        "time": "11:00",
+        "content_type": "dish_showcase",
+        "language": "hindi",
+        "priority": "high"
+      }
+    },
+    "wednesday": {
+      "bengaluru": {
+        "time": "15:00",
+        "content_type": "dish_showcase",
+        "language": "kannada",
+        "priority": "medium"
+      },
+      "delhi": {
+        "time": "16:00",
+        "content_type": "chef_spotlight",
+        "language": "hindi",
+        "priority": "high"
+      }
+    },
+    "friday": {
+      "bengaluru": {
+        "time": "19:00",
+        "content_type": "customer_story",
+        "language": "english",
+        "priority": "medium"
+      },
+      "delhi": {
+        "time": "20:00",
+        "content_type": "dish_showcase",
+        "language": "hindi",
+        "priority": "high"
+      }
+    }
+  },
+  
+  "content_mix": {
+    "chef_spotlight": 0.40,
+    "dish_showcase": 0.35,
+    "customer_story": 0.15,
+    "behind_the_scenes": 0.10
+  },
+  
+  "language_rotation": {
+    "bengaluru": {
+      "english": 0.60,
+      "kannada": 0.30,
+      "hindi": 0.10
+    },
+    "delhi": {
+      "hindi": 0.70,
+      "english": 0.30
+    }
+  },
+  
+  "rules": {
+    "no_repeat_chef_within_days": 14,
+    "no_repeat_dish_within_days": 7,
+    "alternate_emotional_transactional": true,
+    "prioritize_high_rated_chefs": true,
+    "min_chef_rating": 4.5
+  }
+}

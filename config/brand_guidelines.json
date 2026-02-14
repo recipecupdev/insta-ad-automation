@@ -1,0 +1,91 @@
+{
+  "brand_name": "RecipeCup",
+  "tagline": "Homemade food, delivered with love",
+  "mission": "Connect home chefs with food lovers who value authentic, homemade vegetarian meals",
+  
+  "brand_voice": {
+    "tone": "warm, authentic, community-focused",
+    "personality": ["inspiring", "trustworthy", "approachable", "celebratory"],
+    "avoid": ["corporate", "overly casual", "pushy sales"]
+  },
+  
+  "messaging": {
+    "always_emphasize": [
+      "homemade quality",
+      "authentic recipes",
+      "fresh ingredients",
+      "supporting local home chefs",
+      "vegetarian",
+      "made with love"
+    ],
+    "forbidden_words": [
+      "cheap",
+      "discount",
+      "limited time offer",
+      "hurry",
+      "don't miss out",
+      "last chance"
+    ],
+    "preferred_phrases": {
+      "english": [
+        "homemade with love",
+        "authentic flavors",
+        "straight from a home kitchen",
+        "support local chefs",
+        "taste the difference"
+      ],
+      "hindi": [
+        "घर का खाना",
+        "असली स्वाद",
+        "प्यार से बना",
+        "घर की रसोई से",
+        "स्वाद का असली मज़ा"
+      ],
+      "kannada": [
+        "ಮನೆಯ ಅಡುಗೆ",
+        "ನಿಜವಾದ ರುಚಿ",
+        "ಪ್ರೀತಿಯಿಂದ ತಯಾರಿಸಲಾಗಿದೆ",
+        "ಮನೆಯ ಅಡುಗೆಮನೆಯಿಂದ"
+      ]
+    }
+  },
+  
+  "visual_identity": {
+    "primary_color": "#FF6B35",
+    "secondary_color": "#F7931E",
+    "accent_color": "#4ECDC4",
+    "text_color": "#2C3E50",
+    "background_color": "#FFFFFF",
+    "fonts": {
+      "primary": "Poppins",
+      "secondary": "Open Sans",
+      "hindi": "Noto Sans Devanagari",
+      "kannada": "Noto Sans Kannada"
+    }
+  },
+  
+  "content_guidelines": {
+    "caption_max_length": 200,
+    "emoji_usage": "minimal (1-2 max, food-related only)",
+    "hashtag_count": "10-15",
+    "always_include_cta": true,
+    "chef_name_required": true
+  },
+  
+  "target_audience": {
+    "demographics": {
+      "age": "25-45",
+      "income": "middle to upper-middle class",
+      "location": ["Bengaluru", "Delhi"],
+      "dietary": "vegetarian"
+    },
+    "psychographics": [
+      "health-conscious",
+      "values authenticity",
+      "supports local businesses",
+      "tired of restaurant food",
+      "appreciates home-cooked meals",
+      "busy professionals"
+    ]
+  }
+}
