@@ -1,0 +1,89 @@
+{
+  "supported_languages": ["english", "hindi", "kannada"],
+  
+  "language_metadata": {
+    "english": {
+      "name": "English",
+      "native_name": "English",
+      "iso_code": "en",
+      "script": "Latin",
+      "tts_voice_id": "en-IN-Wavenet-D",
+      "tts_language_code": "en-IN",
+      "font": "Poppins"
+    },
+    "hindi": {
+      "name": "Hindi",
+      "native_name": "हिन्दी",
+      "iso_code": "hi",
+      "script": "Devanagari",
+      "tts_voice_id": "hi-IN-Wavenet-D",
+      "tts_language_code": "hi-IN",
+      "font": "Noto Sans Devanagari"
+    },
+    "kannada": {
+      "name": "Kannada",
+      "native_name": "ಕನ್ನಡ",
+      "iso_code": "kn",
+      "script": "Kannada",
+      "tts_voice_id": "kn-IN-Wavenet-A",
+      "tts_language_code": "kn-IN",
+      "font": "Noto Sans Kannada"
+    }
+  },
+  
+  "common_phrases": {
+    "order_now": {
+      "english": "Order now on RecipeCup",
+      "hindi": "अभी ऑर्डर करें RecipeCup पर",
+      "kannada": "ಈಗಲೇ RecipeCup ನಲ್ಲಿ ಆರ್ಡರ್ ಮಾಡಿ"
+    },
+    "link_in_bio": {
+      "english": "Link in bio",
+      "hindi": "लिंक बायो में",
+      "kannada": "ಲಿಂಕ್ ಬಯೋದಲ್ಲಿದೆ"
+    },
+    "tag_a_friend": {
+      "english": "Tag a foodie friend",
+      "hindi": "अपने फूडी दोस्त को टैग करें",
+      "kannada": "ನಿಮ್ಮ ಆಹಾರ ಪ್ರಿಯ ಸ್ನೇಹಿತರನ್ನು ಟ್ಯಾಗ್ ಮಾಡಿ"
+    },
+    "homemade_food": {
+      "english": "Homemade food",
+      "hindi": "घर का खाना",
+      "kannada": "ಮನೆಯ ಅಡುಗೆ"
+    },
+    "authentic_taste": {
+      "english": "Authentic taste",
+      "hindi": "असली स्वाद",
+      "kannada": "ನಿಜವಾದ ರುಚಿ"
+    },
+    "home_chef": {
+      "english": "Home Chef",
+      "hindi": "होम शेफ",
+      "kannada": "ಹೋಮ್ ಚೆಫ್"
+    },
+    "vegetarian": {
+      "english": "Vegetarian",
+      "hindi": "शाकाहारी",
+      "kannada": "ಸಸ್ಯಾಹಾರಿ"
+    },
+    "made_with_love": {
+      "english": "Made with love",
+      "hindi": "प्यार से बना",
+      "kannada": "ಪ್ರೀತಿಯಿಂದ ತಯಾರಿಸಲಾಗಿದೆ"
+    }
+  },
+  
+  "caption_templates": {
+    "chef_spotlight": {
+      "english": "Meet {chef_name}, a home chef from {city} specializing in {cuisine}. {unique_fact}.\n\nOrder their signature {dish} today.\n\n{cta}",
+      "hindi": "{chef_name} से मिलें, {city} की एक होम शेफ जो {cuisine} में माहिर हैं। {unique_fact}।\n\nआज ही उनका स्पेशल {dish} ऑर्डर करें।\n\n{cta}",
+      "kannada": "{chef_name} ಅವರನ್ನು ಭೇಟಿಯಾಗಿ, {city} ನ ಹೋಮ್ ಚೆಫ್ {cuisine} ನಲ್ಲಿ ಪರಿಣತರು। {unique_fact}.\n\nಇಂದು ಅವರ ವಿಶೇಷ {dish} ಆರ್ಡರ್ ಮಾಡಿ.\n\n{cta}"
+    },
+    "dish_showcase": {
+      "english": "{rating} stars. {order_count}+ orders. One {dish} 🔥\n\nChef {chef_name}'s secret? {secret}.\n\n{cta}",
+      "hindi": "{rating} स्टार। {order_count}+ ऑर्डर्स। एक {dish} 🔥\n\nशेफ {chef_name} का सीक्रेट? {secret}।\n\n{cta}",
+      "kannada": "{rating} ಸ್ಟಾರ್ಸ್. {order_count}+ ಆರ್ಡರ್ಸ್. ಒಂದು {dish} 🔥\n\nಚೆಫ್ {chef_name} ಅವರ ರಹಸ್ಯ? {secret}.\n\n{cta}"
+    }
+  }
+}

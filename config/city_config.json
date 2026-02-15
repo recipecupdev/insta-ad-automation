@@ -1,0 +1,114 @@
+{
+  "bengaluru": {
+    "name": "Bengaluru",
+    "timezone": "Asia/Kolkata",
+    "languages": {
+      "primary": "english",
+      "secondary": ["kannada", "hindi"],
+      "distribution": {
+        "english": 0.60,
+        "kannada": 0.30,
+        "hindi": 0.10
+      }
+    },
+    "posting_schedule": {
+      "days": ["monday", "wednesday", "friday"],
+      "times": ["10:00", "15:00", "19:00"],
+      "timezone": "Asia/Kolkata"
+    },
+    "hashtags": {
+      "local": [
+        "#BengaluruFood",
+        "#BangaloreFood",
+        "#BangaloreFoodie",
+        "#NammaOoru",
+        "#BengaluruEats",
+        "#BLRFood",
+        "#BangaloreFoodBloggers"
+      ],
+      "regional": [
+        "#SouthIndianFood",
+        "#KarnatakaFood",
+        "#BengaluruFoodies"
+      ]
+    },
+    "popular_cuisines": [
+      "South Indian",
+      "North Indian",
+      "Chaat",
+      "Biryani",
+      "Dosa varieties",
+      "Karnataka special"
+    ],
+    "festivals": [
+      "Ugadi",
+      "Dasara",
+      "Ganesh Chaturthi",
+      "Diwali",
+      "Sankranti"
+    ]
+  },
+  
+  "delhi": {
+    "name": "Delhi",
+    "timezone": "Asia/Kolkata",
+    "languages": {
+      "primary": "hindi",
+      "secondary": ["english"],
+      "distribution": {
+        "hindi": 0.70,
+        "english": 0.30
+      }
+    },
+    "posting_schedule": {
+      "days": ["monday", "wednesday", "friday"],
+      "times": ["11:00", "16:00", "20:00"],
+      "timezone": "Asia/Kolkata"
+    },
+    "hashtags": {
+      "local": [
+        "#DelhiFood",
+        "#DelhiFoodie",
+        "#DelhiEats",
+        "#DilliKaKhana",
+        "#DelhiNCR",
+        "#DelhiFoodBloggers",
+        "#DelhiDiaries"
+      ],
+      "regional": [
+        "#NorthIndianFood",
+        "#DelhiStreetFood",
+        "#DelhiFoodLovers"
+      ]
+    },
+    "popular_cuisines": [
+      "North Indian",
+      "Punjabi",
+      "Mughlai",
+      "Chaat",
+      "Paratha varieties",
+      "Street food"
+    ],
+    "festivals": [
+      "Holi",
+      "Diwali",
+      "Navratri",
+      "Karva Chauth",
+      "Lohri",
+      "Janmashtami"
+    ]
+  },
+  
+  "common_hashtags": [
+    "#RecipeCup",
+    "#HomemadeFood",
+    "#HomeChef",
+    "#VegetarianFood",
+    "#IndianFood",
+    "#FoodDelivery",
+    "#SupportLocal",
+    "#AuthenticFood",
+    "#HealthyEating",
+    "#FoodLovers"
+  ]
+}
