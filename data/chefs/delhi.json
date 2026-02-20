@@ -1,0 +1,70 @@
+{
+  "chefs": [
+    {
+      "id": "chef_del_001",
+      "name": "Sunita Verma",
+      "city": "delhi",
+      "specialty": "North Indian",
+      "cuisines": ["Punjabi", "Mughlai", "Street food"],
+      "signature_dish": "Chole Bhature",
+      "rating": 4.9,
+      "total_orders": 780,
+      "years_cooking": 10,
+      "story": "Third-generation cook from Old Delhi, famous for her grandmother's chole recipe",
+      "unique_fact": "Slow-cooks chole for 4 hours to get the perfect texture",
+      "languages": ["hindi", "punjabi"],
+      "has_photos": true,
+      "has_videos": false,
+      "asset_paths": {
+        "profile": "data/assets/chefs/chef_del_001_profile.jpg",
+        "dishes": [
+          "data/assets/dishes/chole_bhature_001.jpg"
+        ]
+      }
+    },
+    {
+      "id": "chef_del_002",
+      "name": "Meena Agarwal",
+      "city": "delhi",
+      "specialty": "Bengali",
+      "cuisines": ["Bengali", "Sweets", "Fish-free Bengali"],
+      "signature_dish": "Vegetable Biryani",
+      "rating": 4.8,
+      "total_orders": 520,
+      "years_cooking": 7,
+      "story": "Kolkata native bringing authentic Bengali vegetarian cuisine to Delhi",
+      "unique_fact": "Uses 15 different spices in her biryani masala",
+      "languages": ["bengali", "hindi", "english"],
+      "has_photos": true,
+      "has_videos": false,
+      "asset_paths": {
+        "profile": "data/assets/chefs/chef_del_002_profile.jpg",
+        "dishes": [
+          "data/assets/dishes/veg_biryani_001.jpg"
+        ]
+      }
+    },
+    {
+      "id": "chef_del_003",
+      "name": "Kavita Singh",
+      "city": "delhi",
+      "specialty": "Rajasthani",
+      "cuisines": ["Rajasthani", "Marwari", "Traditional sweets"],
+      "signature_dish": "Dal Baati Churma",
+      "rating": 4.7,
+      "total_orders": 410,
+      "years_cooking": 9,
+      "story": "From Jaipur, now sharing royal Rajasthani flavors with Delhi food lovers",
+      "unique_fact": "Bakes baati in a traditional clay oven for authentic taste",
+      "languages": ["hindi", "rajasthani"],
+      "has_photos": true,
+      "has_videos": false,
+      "asset_paths": {
+        "profile": "data/assets/chefs/chef_del_003_profile.jpg",
+        "dishes": [
+          "data/assets/dishes/dal_baati_churma_001.jpg"
+        ]
+      }
+    }
+  ]
+}

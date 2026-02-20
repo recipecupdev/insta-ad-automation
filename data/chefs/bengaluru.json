@@ -1,0 +1,70 @@
+{
+  "chefs": [
+    {
+      "id": "chef_blr_001",
+      "name": "Lakshmi Rao",
+      "city": "bengaluru",
+      "specialty": "South Indian",
+      "cuisines": ["Karnataka special", "Udupi cuisine", "Dosa varieties"],
+      "signature_dish": "Bisi Bele Bath",
+      "rating": 4.8,
+      "total_orders": 450,
+      "years_cooking": 8,
+      "story": "Former software engineer who turned her passion for traditional Karnataka recipes into a full-time career",
+      "unique_fact": "Uses her grandmother's 50-year-old recipe for sambar powder",
+      "languages": ["kannada", "english"],
+      "has_photos": true,
+      "has_videos": false,
+      "asset_paths": {
+        "profile": "data/assets/chefs/chef_blr_001_profile.jpg",
+        "dishes": [
+          "data/assets/dishes/bisi_bele_bath_001.jpg"
+        ]
+      }
+    },
+    {
+      "id": "chef_blr_002",
+      "name": "Rajesh Kumar",
+      "city": "bengaluru",
+      "specialty": "North Indian",
+      "cuisines": ["Punjabi", "Tandoor dishes", "Paneer specialties"],
+      "signature_dish": "Paneer Tikka",
+      "rating": 4.9,
+      "total_orders": 620,
+      "years_cooking": 5,
+      "story": "Learned cooking from his mother in Amritsar, now brings authentic Punjabi flavors to Bengaluru",
+      "unique_fact": "Marinates paneer for 12 hours using homemade spices",
+      "languages": ["hindi", "english"],
+      "has_photos": true,
+      "has_videos": false,
+      "asset_paths": {
+        "profile": "data/assets/chefs/chef_blr_002_profile.jpg",
+        "dishes": [
+          "data/assets/dishes/paneer_tikka_001.jpg"
+        ]
+      }
+    },
+    {
+      "id": "chef_blr_003",
+      "name": "Priya Sharma",
+      "city": "bengaluru",
+      "specialty": "Gujarati",
+      "cuisines": ["Gujarati", "Kathiyawadi", "Fasting food"],
+      "signature_dish": "Dal Dhokli",
+      "rating": 4.7,
+      "total_orders": 380,
+      "years_cooking": 6,
+      "story": "Homemaker who started cooking to share her family's traditional Gujarati recipes with Bengaluru",
+      "unique_fact": "Specializes in authentic fasting-friendly dishes for Navratri",
+      "languages": ["gujarati", "hindi", "english"],
+      "has_photos": true,
+      "has_videos": false,
+      "asset_paths": {
+        "profile": "data/assets/chefs/chef_blr_003_profile.jpg",
+        "dishes": [
+          "data/assets/dishes/dal_dhokli_001.jpg"
+        ]
+      }
+    }
+  ]
+}
